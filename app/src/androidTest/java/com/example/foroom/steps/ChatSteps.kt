@@ -3,6 +3,7 @@ package com.example.foroom.steps
 import androidx.test.espresso.Espresso.pressBack
 import com.example.foroom.Helper.KeyboardHelper
 import com.example.foroom.Helper.getText
+import com.example.foroom.Helper.scrollSlowlyDown
 import com.example.foroom.Helper.tap
 import com.example.foroom.Helper.typeText
 import com.example.foroom.page.ChatPage
@@ -45,6 +46,11 @@ class ChatSteps {
 
     fun dismissKeyboard(): ChatSteps {
         KeyboardHelper.closeKeyboard()
+        return this
+    }
+
+    fun scrollDownInChat(): ChatSteps {
+        scrollSlowlyDown()
         return this
     }
 }

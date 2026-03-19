@@ -26,8 +26,10 @@ class UserProfileTests : BaseTest() {
 
     @Before
     override fun beforeMethod() {
-        if (testName.methodName == "passwordUpdate") return
-        super.beforeMethod()
+        when (testName.methodName) {
+            "passwordUpdate" -> return
+            else -> super.beforeMethod()
+        }
     }
 
     @Test

@@ -37,4 +37,10 @@ class LoginSteps {
         LoginPage.signUpBtn.tap()
         return this
     }
+
+    fun waitForLoginVisibility(): LoginSteps {
+        onView(LoginPage.logInBtn)
+            .waitUntilVisible(TIMEOUT)
+        return this
+    }
 }
